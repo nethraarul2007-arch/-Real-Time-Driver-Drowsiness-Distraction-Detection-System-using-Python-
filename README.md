@@ -1,0 +1,2 @@
+# -Real-Time-Driver-Drowsiness-Distraction-Detection-System-using-Python-
+# Real-Time Driver Drowsiness &amp; Distraction Detection System  An advanced Python-based **Driver Monitoring System (DMS)** that uses **OpenCV and MediaPipe** to detect drowsiness, eye closure, yawning, gaze deviation, and driver distraction in real time It machine learning, temporal monitoring, risk scoring, and audio alerts to improve driver safety
